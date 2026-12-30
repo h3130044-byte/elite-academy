@@ -1,0 +1,21 @@
+// YouTube lesson videos (each id verified embeddable via oEmbed)
+export const videos = {
+  'math-1-1': 'lSdDjhjB2MQ',
+  'math-1-2': 'atXuMJ7Oumo',
+  'math-2-1': 'RS5eYnTSCZU',
+  'math-2-2': 'AxDXP8RqnnM',
+  'math-3-1': 'SMaq_DveGY0',
+  'math-3-2': '3l1DtTY2qvc',
+  'phys-1-1': '8Ha1l5BNwuA',
+  'phys-1-2': 'UNDtpDIGIx8',
+  'phys-2-1': 'YeE9HBnWx8M',
+  'phys-2-2': 'cAD9vjhIc2c',
+  'phys-3-1': 'oGV-kHziUqs',
+  'phys-3-2': 'XYwbkN0Z_9I',
+  'bio-1-1': '2xv1BpwXbgw',
+  'bio-1-2': 'C6AB7QbytAE',
+  'bio-2-1': 'IUs9rqEUHpA',
+  'bio-2-2': 'JTebChTwGck',
+  'bio-3-1': '0sBvQPMIH50',
+  'bio-3-2': 'R6ToJQIstQ0',
+}
